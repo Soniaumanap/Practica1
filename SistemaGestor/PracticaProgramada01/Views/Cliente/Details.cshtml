@@ -1,0 +1,28 @@
+﻿@model ClienteDto
+@{
+    ViewData["Title"] = "Detalle de Cliente";
+}
+<h1>Detalle</h1>
+<div class="card">
+    <div class="card-body">
+        <dl class="row">
+            <dt class="col-sm-3">Id</dt>
+            <dd class="col-sm-9">@Model.Id</dd>
+            <dt class="col-sm-3">Nombre</dt>
+            <dd class="col-sm-9">@Model.Nombre</dd>
+            <dt class="col-sm-3">Apellido</dt>
+            <dd class="col-sm-9">@Model.Apellido</dd>
+            <dt class="col-sm-3">Teléfonos</dt>
+            <dd class="col-sm-9">
+                <ul>
+                    @foreach (var t in Model.Telefonos)
+                    {
+                        <li>@t.Numero</li>
+                    }
+                </ul>
+            </dd>
+        </dl>
+        <a asp-action="Index" class="btn btn-secondary">Volver</a>
+        <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-warning">Editar</a>
+    </div>
+</div>
