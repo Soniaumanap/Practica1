@@ -1,29 +1,33 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Sofup\\Documentos\\Sofi\\PP1\\SistemaGestor\\",
+  "WorkspaceRootPath": "C:\\Users\\v-ronaldan\\OneDrive - Microsoft\\Documents\\PrograAvanzada\\PP1\\SistemaGestor\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{8ED2635C-DCBA-4971-B151-B3B7EB1D5C69}|BusinessLogicLayer\\BusinessLogicLayer.csproj|c:\\users\\sofup\\documentos\\sofi\\pp1\\sistemagestor\\businesslogiclayer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8ED2635C-DCBA-4971-B151-B3B7EB1D5C69}|BusinessLogicLayer\\BusinessLogicLayer.csproj|solutionrelative:businesslogiclayer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{8ED2635C-DCBA-4971-B151-B3B7EB1D5C69}|BusinessLogicLayer\\BusinessLogicLayer.csproj|c:\\users\\v-ronaldan\\onedrive - microsoft\\documents\\prograavanzada\\pp1\\sistemagestor\\businesslogiclayer\\dtos\\clientesdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8ED2635C-DCBA-4971-B151-B3B7EB1D5C69}|BusinessLogicLayer\\BusinessLogicLayer.csproj|solutionrelative:businesslogiclayer\\dtos\\clientesdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7A080CDC-D2A0-4B12-AD76-23E2A7BC1C2A}|DataAccessLayer\\DataAccessLayer.csproj|c:\\users\\sofup\\documentos\\sofi\\pp1\\sistemagestor\\dataaccesslayer\\repositorio\\clientesrepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{8ED2635C-DCBA-4971-B151-B3B7EB1D5C69}|BusinessLogicLayer\\BusinessLogicLayer.csproj|c:\\users\\v-ronaldan\\onedrive - microsoft\\documents\\prograavanzada\\pp1\\sistemagestor\\businesslogiclayer\\dtos\\customresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8ED2635C-DCBA-4971-B151-B3B7EB1D5C69}|BusinessLogicLayer\\BusinessLogicLayer.csproj|solutionrelative:businesslogiclayer\\dtos\\customresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A080CDC-D2A0-4B12-AD76-23E2A7BC1C2A}|DataAccessLayer\\DataAccessLayer.csproj|c:\\users\\v-ronaldan\\onedrive - microsoft\\documents\\prograavanzada\\pp1\\sistemagestor\\dataaccesslayer\\repositorio\\clientesrepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7A080CDC-D2A0-4B12-AD76-23E2A7BC1C2A}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\repositorio\\clientesrepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7A080CDC-D2A0-4B12-AD76-23E2A7BC1C2A}|DataAccessLayer\\DataAccessLayer.csproj|c:\\users\\sofup\\documentos\\sofi\\pp1\\sistemagestor\\dataaccesslayer\\repositorio\\iclientesrepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7A080CDC-D2A0-4B12-AD76-23E2A7BC1C2A}|DataAccessLayer\\DataAccessLayer.csproj|c:\\users\\v-ronaldan\\onedrive - microsoft\\documents\\prograavanzada\\pp1\\sistemagestor\\dataaccesslayer\\repositorio\\iclientesrepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7A080CDC-D2A0-4B12-AD76-23E2A7BC1C2A}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\repositorio\\iclientesrepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7A080CDC-D2A0-4B12-AD76-23E2A7BC1C2A}|DataAccessLayer\\DataAccessLayer.csproj|c:\\users\\sofup\\documentos\\sofi\\pp1\\sistemagestor\\dataaccesslayer\\dataaccesslayer.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "AbsoluteMoniker": "D:0:0:{7A080CDC-D2A0-4B12-AD76-23E2A7BC1C2A}|DataAccessLayer\\DataAccessLayer.csproj|c:\\users\\v-ronaldan\\onedrive - microsoft\\documents\\prograavanzada\\pp1\\sistemagestor\\dataaccesslayer\\dataaccesslayer.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{7A080CDC-D2A0-4B12-AD76-23E2A7BC1C2A}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\dataaccesslayer.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7A080CDC-D2A0-4B12-AD76-23E2A7BC1C2A}|DataAccessLayer\\DataAccessLayer.csproj|c:\\users\\sofup\\documentos\\sofi\\pp1\\sistemagestor\\dataaccesslayer\\entidades\\clientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7A080CDC-D2A0-4B12-AD76-23E2A7BC1C2A}|DataAccessLayer\\DataAccessLayer.csproj|c:\\users\\v-ronaldan\\onedrive - microsoft\\documents\\prograavanzada\\pp1\\sistemagestor\\dataaccesslayer\\entidades\\clientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7A080CDC-D2A0-4B12-AD76-23E2A7BC1C2A}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\entidades\\clientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7A080CDC-D2A0-4B12-AD76-23E2A7BC1C2A}|DataAccessLayer\\DataAccessLayer.csproj|c:\\users\\sofup\\documentos\\sofi\\pp1\\sistemagestor\\dataaccesslayer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7A080CDC-D2A0-4B12-AD76-23E2A7BC1C2A}|DataAccessLayer\\DataAccessLayer.csproj|c:\\users\\v-ronaldan\\onedrive - microsoft\\documents\\prograavanzada\\pp1\\sistemagestor\\dataaccesslayer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7A080CDC-D2A0-4B12-AD76-23E2A7BC1C2A}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -34,72 +38,15 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 56,
           "Children": [
             {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Sofup\\Documentos\\Sofi\\PP1\\SistemaGestor\\BusinessLogicLayer\\Program.cs",
-              "RelativeDocumentMoniker": "BusinessLogicLayer\\Program.cs",
-              "ToolTip": "C:\\Users\\Sofup\\Documentos\\Sofi\\PP1\\SistemaGestor\\BusinessLogicLayer\\Program.cs",
-              "RelativeToolTip": "BusinessLogicLayer\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-12T04:01:21.416Z",
-              "EditorCaption": ""
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
             },
             {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "ClientesRepositorio.cs",
-              "DocumentMoniker": "C:\\Users\\Sofup\\Documentos\\Sofi\\PP1\\SistemaGestor\\DataAccessLayer\\Repositorio\\ClientesRepositorio.cs",
-              "RelativeDocumentMoniker": "DataAccessLayer\\Repositorio\\ClientesRepositorio.cs",
-              "ToolTip": "C:\\Users\\Sofup\\Documentos\\Sofi\\PP1\\SistemaGestor\\DataAccessLayer\\Repositorio\\ClientesRepositorio.cs",
-              "RelativeToolTip": "DataAccessLayer\\Repositorio\\ClientesRepositorio.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFEAAAAnAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-12T03:54:14.887Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "IClientesRepositorio.cs",
-              "DocumentMoniker": "C:\\Users\\Sofup\\Documentos\\Sofi\\PP1\\SistemaGestor\\DataAccessLayer\\Repositorio\\IClientesRepositorio.cs",
-              "RelativeDocumentMoniker": "DataAccessLayer\\Repositorio\\IClientesRepositorio.cs",
-              "ToolTip": "C:\\Users\\Sofup\\Documentos\\Sofi\\PP1\\SistemaGestor\\DataAccessLayer\\Repositorio\\IClientesRepositorio.cs",
-              "RelativeToolTip": "DataAccessLayer\\Repositorio\\IClientesRepositorio.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAyAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-12T03:46:51.197Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Clientes.cs",
-              "DocumentMoniker": "C:\\Users\\Sofup\\Documentos\\Sofi\\PP1\\SistemaGestor\\DataAccessLayer\\Entidades\\Clientes.cs",
-              "RelativeDocumentMoniker": "DataAccessLayer\\Entidades\\Clientes.cs",
-              "ToolTip": "C:\\Users\\Sofup\\Documentos\\Sofi\\PP1\\SistemaGestor\\DataAccessLayer\\Entidades\\Clientes.cs",
-              "RelativeToolTip": "DataAccessLayer\\Entidades\\Clientes.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAwAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-12T03:45:04.085Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "DataAccessLayer",
-              "DocumentMoniker": "C:\\Users\\Sofup\\Documentos\\Sofi\\PP1\\SistemaGestor\\DataAccessLayer\\DataAccessLayer.csproj",
-              "RelativeDocumentMoniker": "DataAccessLayer\\DataAccessLayer.csproj",
-              "ToolTip": "C:\\Users\\Sofup\\Documentos\\Sofi\\PP1\\SistemaGestor\\DataAccessLayer\\DataAccessLayer.csproj",
-              "RelativeToolTip": "DataAccessLayer\\DataAccessLayer.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-10-12T03:44:26.3Z",
-              "EditorCaption": ""
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
             },
             {
               "$type": "Bookmark",
@@ -315,24 +262,94 @@
             },
             {
               "$type": "Bookmark",
-              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
-            },
-            {
-              "$type": "Bookmark",
               "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
             },
             {
               "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ClientesDto.cs",
+              "DocumentMoniker": "C:\\Users\\v-ronaldan\\OneDrive - Microsoft\\Documents\\PrograAvanzada\\PP1\\SistemaGestor\\BusinessLogicLayer\\Dtos\\ClientesDto.cs",
+              "RelativeDocumentMoniker": "BusinessLogicLayer\\Dtos\\ClientesDto.cs",
+              "ToolTip": "C:\\Users\\v-ronaldan\\OneDrive - Microsoft\\Documents\\PrograAvanzada\\PP1\\SistemaGestor\\BusinessLogicLayer\\Dtos\\ClientesDto.cs",
+              "RelativeToolTip": "BusinessLogicLayer\\Dtos\\ClientesDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-12T04:21:04.779Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CustomResponse.cs",
+              "DocumentMoniker": "C:\\Users\\v-ronaldan\\OneDrive - Microsoft\\Documents\\PrograAvanzada\\PP1\\SistemaGestor\\BusinessLogicLayer\\Dtos\\CustomResponse.cs",
+              "RelativeDocumentMoniker": "BusinessLogicLayer\\Dtos\\CustomResponse.cs",
+              "ToolTip": "C:\\Users\\v-ronaldan\\OneDrive - Microsoft\\Documents\\PrograAvanzada\\PP1\\SistemaGestor\\BusinessLogicLayer\\Dtos\\CustomResponse.cs",
+              "RelativeToolTip": "BusinessLogicLayer\\Dtos\\CustomResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-12T04:19:11.882Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ClientesRepositorio.cs",
+              "DocumentMoniker": "C:\\Users\\v-ronaldan\\OneDrive - Microsoft\\Documents\\PrograAvanzada\\PP1\\SistemaGestor\\DataAccessLayer\\Repositorio\\ClientesRepositorio.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\Repositorio\\ClientesRepositorio.cs",
+              "ToolTip": "C:\\Users\\v-ronaldan\\OneDrive - Microsoft\\Documents\\PrograAvanzada\\PP1\\SistemaGestor\\DataAccessLayer\\Repositorio\\ClientesRepositorio.cs",
+              "RelativeToolTip": "DataAccessLayer\\Repositorio\\ClientesRepositorio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-12T03:54:14.887Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IClientesRepositorio.cs",
+              "DocumentMoniker": "C:\\Users\\v-ronaldan\\OneDrive - Microsoft\\Documents\\PrograAvanzada\\PP1\\SistemaGestor\\DataAccessLayer\\Repositorio\\IClientesRepositorio.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\Repositorio\\IClientesRepositorio.cs",
+              "ToolTip": "C:\\Users\\v-ronaldan\\OneDrive - Microsoft\\Documents\\PrograAvanzada\\PP1\\SistemaGestor\\DataAccessLayer\\Repositorio\\IClientesRepositorio.cs",
+              "RelativeToolTip": "DataAccessLayer\\Repositorio\\IClientesRepositorio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-12T03:46:51.197Z"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 5,
+              "Title": "Clientes.cs",
+              "DocumentMoniker": "C:\\Users\\v-ronaldan\\OneDrive - Microsoft\\Documents\\PrograAvanzada\\PP1\\SistemaGestor\\DataAccessLayer\\Entidades\\Clientes.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\Entidades\\Clientes.cs",
+              "ToolTip": "C:\\Users\\v-ronaldan\\OneDrive - Microsoft\\Documents\\PrograAvanzada\\PP1\\SistemaGestor\\DataAccessLayer\\Entidades\\Clientes.cs",
+              "RelativeToolTip": "DataAccessLayer\\Entidades\\Clientes.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-12T03:45:04.085Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DataAccessLayer.csproj",
+              "DocumentMoniker": "C:\\Users\\v-ronaldan\\OneDrive - Microsoft\\Documents\\PrograAvanzada\\PP1\\SistemaGestor\\DataAccessLayer\\DataAccessLayer.csproj",
+              "RelativeDocumentMoniker": "DataAccessLayer\\DataAccessLayer.csproj",
+              "ToolTip": "C:\\Users\\v-ronaldan\\OneDrive - Microsoft\\Documents\\PrograAvanzada\\PP1\\SistemaGestor\\DataAccessLayer\\DataAccessLayer.csproj",
+              "RelativeToolTip": "DataAccessLayer\\DataAccessLayer.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-12T03:44:26.3Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Sofup\\Documentos\\Sofi\\PP1\\SistemaGestor\\DataAccessLayer\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\v-ronaldan\\OneDrive - Microsoft\\Documents\\PrograAvanzada\\PP1\\SistemaGestor\\DataAccessLayer\\Program.cs",
               "RelativeDocumentMoniker": "DataAccessLayer\\Program.cs",
-              "ToolTip": "C:\\Users\\Sofup\\Documentos\\Sofi\\PP1\\SistemaGestor\\DataAccessLayer\\Program.cs",
+              "ToolTip": "C:\\Users\\v-ronaldan\\OneDrive - Microsoft\\Documents\\PrograAvanzada\\PP1\\SistemaGestor\\DataAccessLayer\\Program.cs",
               "RelativeToolTip": "DataAccessLayer\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-12T03:29:50.918Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-12T03:29:50.918Z"
             }
           ]
         },
