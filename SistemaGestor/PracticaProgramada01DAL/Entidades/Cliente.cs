@@ -8,5 +8,6 @@
 
         // Colección en memoria
         public List<Telefono> Telefonos { get; set; } = new();
+        public List<Correo> Correos { get; set; } = new();
     }
 }

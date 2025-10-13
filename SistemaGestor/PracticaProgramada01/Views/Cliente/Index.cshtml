@@ -15,6 +15,7 @@
             <th>Nombre</th>
             <th>Apellido</th>
             <th>Teléfonos</th>
+            <th>Correo</th>
             <th></th>
         </tr>
     </thead>
@@ -27,6 +28,9 @@
                 <td>@c.Apellido</td>
                 <td>
                     @string.Join(", ", c.Telefonos.Select(t => t.Numero))
+                </td>
+                <td>
+                    @string.Join(", ", c.Correos.Select(t => t.Correo))
                 </td>
                 <td class="text-end">
                     <a asp-action="Details" asp-route-id="@c.Id" class="btn btn-sm btn-info">Detalle</a>

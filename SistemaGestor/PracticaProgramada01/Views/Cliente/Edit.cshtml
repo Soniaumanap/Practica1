@@ -16,13 +16,15 @@
         <input asp-for="Apellido" class="form-control" />
         <span asp-validation-for="Apellido" class="text-danger"></span>
     </div>
-
+    <h5>Correo</h5>
+    <div id="correo-container">
+        @Html.EditorFor(m => m.Correos)
+    </div>
     <h5>Teléfonos</h5>
     <div id="telefonos-container">
         @Html.EditorFor(m => m.Telefonos)
     </div>
     <button type="button" class="btn btn-outline-primary mb-3" onclick="addTelefono()">Agregar teléfono</button>
-
     <div>
         <button type="submit" class="btn btn-success">Guardar cambios</button>
         <a asp-action="Index" class="btn btn-secondary">Cancelar</a>

@@ -1,6 +1,7 @@
 ﻿using Microsoft.AspNetCore.Mvc;
 using PracticaProgramada01BLL.Dtos;
 using PracticaProgramada01BLL.Servicios;
+using PracticaProgramada01DAL.Entidades;
 
 namespace PracticaProgramada01.Controllers
 {
@@ -31,7 +32,11 @@ namespace PracticaProgramada01.Controllers
         }
 
         // GET: Cliente/Create
-        public IActionResult Create() => View(new ClienteDto { Telefonos = new List<TelefonoDto> { new TelefonoDto() } });
+        public IActionResult Create() => View(new ClienteDto
+        {
+            Telefonos = new List<TelefonoDto> { new TelefonoDto() },
+            Correos = new List<CorreoDto> { new CorreoDto() } 
+        });
 
         // POST: Cliente/Create
         [HttpPost]
@@ -57,6 +62,7 @@ namespace PracticaProgramada01.Controllers
             if (r.EsError) return NotFound();
             // Garantizar al menos una fila de teléfono en UI
             if (r.Data!.Telefonos.Count == 0) r.Data.Telefonos.Add(new TelefonoDto());
+            if (r.Data!.Correos.Count == 0) r.Data.Correos.Add(new CorreoDto());
             return View(r.Data);
         }
 

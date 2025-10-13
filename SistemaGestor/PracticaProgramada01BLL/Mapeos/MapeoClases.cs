@@ -10,6 +10,11 @@ namespace PracticaProgramada01BLL.Mapeos
         {
             CreateMap<Cliente, ClienteDto>().ReverseMap();
             CreateMap<Telefono, TelefonoDto>().ReverseMap();
+            CreateMap<Correo, CorreoDto>()
+            .ForMember(dest => dest.Correo, opt => opt.MapFrom(src => src.Email))
+            .ReverseMap()
+            .ForMember(dest => dest.Email, opt => opt.MapFrom(src => src.Correo));
+
         }
     }
 }

@@ -1,0 +1,6 @@
+﻿@model PracticaProgramada01BLL.Dtos.CorreoDto
+<div class="input-group mb-2 telefono-row">
+    <input asp-for="Correo" class="form-control" placeholder="Correo Electrónico" />
+    <input type="hidden" asp-for="Id" />
+</div>
+<span asp-validation-for="Correo" class="text-danger"></span>
