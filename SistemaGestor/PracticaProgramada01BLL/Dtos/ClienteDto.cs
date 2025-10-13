@@ -14,5 +14,8 @@ namespace PracticaProgramada01BLL.Dtos
 
         [MinLength(0)]
         public List<TelefonoDto> Telefonos { get; set; } = new();
+
+        [MinLength(0)]
+        public List<CorreoDto> Correos { get; set; } = new();
     }
 }

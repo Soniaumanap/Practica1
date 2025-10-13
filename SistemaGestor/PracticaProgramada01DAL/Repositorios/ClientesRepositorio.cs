@@ -8,19 +8,30 @@ namespace PracticaProgramada01DAL.Repositorios
         private readonly List<Cliente> _clientes = new()
         {
             new Cliente {
-                Id = 1, Nombre = "Juan", Apellido = "Pérez",
+                Id = 1,
+                Nombre = "Juan",
+                Apellido = "Pérez",
                 Telefonos = new List<Telefono> {
                     new Telefono { Id = 1, Numero = "8888-8888" },
                     new Telefono { Id = 2, Numero = "2222-2222" },
+                },
+                Correos = new List<Correo> {
+                    new Correo { Id = 1, Email = "juan.perez@gmail.com" }
                 }
             },
             new Cliente {
-                Id = 2, Nombre = "María", Apellido = "Gómez",
+                Id = 2,
+                Nombre = "María",
+                Apellido = "Gómez",
                 Telefonos = new List<Telefono> {
                     new Telefono { Id = 3, Numero = "8777-7777" }
+                },
+                Correos = new List<Correo> {
+                    new Correo { Id = 3, Email = "maria.gomez@hotmail.com" }
                 }
             }
         };
+
 
         public async Task<List<Cliente>> ObtenerClientesAsync()
             => _clientes.ToList();
@@ -57,8 +68,14 @@ namespace PracticaProgramada01DAL.Repositorios
                 ? _clientes.SelectMany(c => c.Telefonos).Max(t => t.Id) + 1 : 1;
             foreach (var t in cliente.Telefonos.Where(t => t.Id == 0))
                 t.Id = nextTelId++;
-
             existente.Telefonos = cliente.Telefonos.ToList();
+
+            int nextCorreoId = _clientes.SelectMany(c => c.Correos).Any()
+                ? _clientes.SelectMany(c => c.Correos).Max(t => t.Id) + 1 : 1;
+            foreach (var t in cliente.Correos.Where(t => t.Id == 0))
+                t.Id = nextCorreoId++;
+            existente.Correos = cliente.Correos.ToList();
+
             return true;
         }
 
