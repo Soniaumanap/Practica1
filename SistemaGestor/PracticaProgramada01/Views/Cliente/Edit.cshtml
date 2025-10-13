@@ -1,0 +1,50 @@
+﻿@model ClienteDto
+@{
+    ViewData["Title"] = "Editar Cliente";
+}
+<h1>Editar Cliente</h1>
+
+<form asp-action="Edit" method="post">
+    <input type="hidden" asp-for="Id" />
+    <div class="mb-3">
+        <label asp-for="Nombre" class="form-label"></label>
+        <input asp-for="Nombre" class="form-control" />
+        <span asp-validation-for="Nombre" class="text-danger"></span>
+    </div>
+    <div class="mb-3">
+        <label asp-for="Apellido" class="form-label"></label>
+        <input asp-for="Apellido" class="form-control" />
+        <span asp-validation-for="Apellido" class="text-danger"></span>
+    </div>
+
+    <h5>Teléfonos</h5>
+    <div id="telefonos-container">
+        @Html.EditorFor(m => m.Telefonos)
+    </div>
+    <button type="button" class="btn btn-outline-primary mb-3" onclick="addTelefono()">Agregar teléfono</button>
+
+    <div>
+        <button type="submit" class="btn btn-success">Guardar cambios</button>
+        <a asp-action="Index" class="btn btn-secondary">Cancelar</a>
+    </div>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+    <script>
+        function addTelefono() {
+            const index = document.querySelectorAll('#telefonos-container .telefono-row').length;
+            const container = document.getElementById('telefonos-container');
+            const html = `
+                        <div class="input-group mb-2 telefono-row">
+                            <input class="form-control" name="Telefonos[${index}].Numero" placeholder="Número de teléfono" />
+                            <input type="hidden" name="Telefonos[${index}].Id" value="0" />
+                            <button type="button" class="btn btn-outline-danger" onclick="removeTelefono(this)">Quitar</button>
+                        </div>`;
+            container.insertAdjacentHTML('beforeend', html);
+        }
+        function removeTelefono(btn) {
+            btn.closest('.telefono-row').remove();
+        }
+    </script>
+}

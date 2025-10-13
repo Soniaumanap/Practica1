@@ -1,0 +1,7 @@
+﻿@model PracticaProgramada01BLL.Dtos.TelefonoDto
+<div class="input-group mb-2 telefono-row">
+    <input asp-for="Numero" class="form-control" placeholder="Número de teléfono" />
+    <input type="hidden" asp-for="Id" />
+    <button type="button" class="btn btn-outline-danger" onclick="removeTelefono(this)">Quitar</button>
+</div>
+<span asp-validation-for="Numero" class="text-danger"></span>
