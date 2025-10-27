@@ -1,0 +1,242 @@
+﻿@using BusinessLogicLayer.Dtos
+@{
+    ViewData["Title"] = "Listado de Clientes";
+}
+
+<h1 class="mb-3">@ViewData["Title"]</h1>
+
+<button id="btnNuevo" class="btn btn-primary mb-3">Nuevo Cliente</button>
+
+<table id="tablaClientes" class="table table-striped">
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>Identificación</th>
+            <th>Nombre</th>
+            <th>Apellido</th>
+            <th>Teléfono</th>
+            <th>Correo</th>
+            <th>Dirección</th>
+            <th>Acciones</th>
+        </tr>
+    </thead>
+    <tbody>
+        <!-- aquí se van a inyectar las filas vía JS -->
+    </tbody>
+</table>
+
+<!-- Modal Crear / Editar -->
+<div class="modal fade" id="modalCliente" tabindex="-1" aria-labelledby="modalClienteLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <form id="formCliente">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="modalClienteLabel">Cliente</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+
+                <div class="modal-body">
+                    <input type="hidden" id="Id" name="Id" />
+
+                    <div class="mb-3">
+                        <label class="form-label">Identificación</label>
+                        <input class="form-control" id="Identificacion" name="Identificacion" />
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Nombre</label>
+                        <input class="form-control" id="Nombre" name="Nombre" />
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Apellido</label>
+                        <input class="form-control" id="Apellido" name="Apellido" />
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Fecha de Nacimiento</label>
+                        <input type="date" class="form-control" id="FechaNacimiento" name="FechaNacimiento" />
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Teléfono</label>
+                        <input class="form-control" id="Telefono" name="Telefono" />
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Correo</label>
+                        <input class="form-control" id="Correo" name="Correo" />
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Dirección</label>
+                        <input class="form-control" id="Direccion" name="Direccion" />
+                    </div>
+                </div>
+
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+                    <button type="submit" class="btn btn-primary" id="btnGuardar">Guardar</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        // Cargar lista al entrar
+        document.addEventListener("DOMContentLoaded", function () {
+            cargarClientes();
+        });
+
+        async function cargarClientes() {
+            const resp = await fetch('@Url.Action("ObtenerClientes", "Clientes")');
+            const data = await resp.json();
+
+            const tbody = document.querySelector("#tablaClientes tbody");
+            tbody.innerHTML = "";
+
+            // data.Data debería ser List<ClientesDto> envuelto en CustomResponse<List<ClientesDto>>
+            if (data && data.data) {
+                data.data.forEach(c => {
+                    const tr = document.createElement("tr");
+
+                    tr.innerHTML = `
+                        <td>${c.id}</td>
+                        <td>${c.identificacion ?? ""}</td>
+                        <td>${c.nombre}</td>
+                        <td>${c.apellido}</td>
+                        <td>${c.telefono ?? ""}</td>
+                        <td>${c.correo ?? ""}</td>
+                        <td>${c.direccion ?? ""}</td>
+                        <td>
+                            <button class="btn btn-sm btn-warning me-1" onclick="editar(${c.id})">Editar</button>
+                            <button class="btn btn-sm btn-danger" onclick="eliminar(${c.id})">Eliminar</button>
+                        </td>
+                    `;
+
+                    tbody.appendChild(tr);
+                });
+            } else {
+                // si hubo error en la respuesta
+                const tr = document.createElement("tr");
+                tr.innerHTML = `<td colspan="8" class="text-center text-danger">${data?.mensaje ?? "Error cargando clientes"}</td>`;
+                tbody.appendChild(tr);
+            }
+        }
+
+        // Abrir modal en modo "nuevo"
+        document.getElementById("btnNuevo").addEventListener("click", function () {
+            limpiarFormulario();
+            document.getElementById("modalClienteLabel").textContent = "Nuevo Cliente";
+            modoEdicion = false;
+            const modal = new bootstrap.Modal(document.getElementById('modalCliente'));
+            modal.show();
+        });
+
+        // Estado interno: crear o editar
+        let modoEdicion = false;
+
+        async function editar(id) {
+            const resp = await fetch('@Url.Action("ObtenerClientePorId", "Clientes")' + '?id=' + id);
+            const data = await resp.json();
+
+            if (data.esError) {
+                alert(data.mensaje); // aquí podrías usar SweetAlert
+                return;
+            }
+
+            const c = data.data;
+
+            // Llenar formulario con datos existentes
+            document.getElementById("Id").value = c.id;
+            document.getElementById("Identificacion").value = c.identificacion ?? "";
+            document.getElementById("Nombre").value = c.nombre;
+            document.getElementById("Apellido").value = c.apellido;
+            document.getElementById("FechaNacimiento").value = c.fechaNacimiento ? c.fechaNacimiento.substring(0,10) : "";
+            document.getElementById("Telefono").value = c.telefono ?? "";
+            document.getElementById("Correo").value = c.correo ?? "";
+            document.getElementById("Direccion").value = c.direccion ?? "";
+
+            document.getElementById("modalClienteLabel").textContent = "Editar Cliente";
+            modoEdicion = true;
+
+            const modal = new bootstrap.Modal(document.getElementById('modalCliente'));
+            modal.show();
+        }
+
+        // Enviar formulario (crear o editar)
+        document.getElementById("formCliente").addEventListener("submit", async function (e) {
+            e.preventDefault();
+
+            // Armar objeto que coincide con ClientesDto
+            const clienteDto = {
+                id: parseInt(document.getElementById("Id").value || "0"),
+                identificacion: document.getElementById("Identificacion").value,
+                nombre: document.getElementById("Nombre").value,
+                apellido: document.getElementById("Apellido").value,
+                fechaNacimiento: document.getElementById("FechaNacimiento").value,
+                telefono: document.getElementById("Telefono").value,
+                correo: document.getElementById("Correo").value,
+                direccion: document.getElementById("Direccion").value
+            };
+
+            // Elegir endpoint según si es crear o editar
+            const url = modoEdicion
+                ? '@Url.Action("EditarCliente", "Clientes")'
+                : '@Url.Action("CrearCliente", "Clientes")';
+
+            const resp = await fetch(url, {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/json",
+                    // Antiforgery token si decides incluirlo vía header
+                },
+                body: JSON.stringify(clienteDto)
+            });
+
+            const data = await resp.json();
+
+            if (data.esError) {
+                alert(data.mensaje); // reemplazar con SweetAlert
+                return;
+            }
+
+            // cerrar modal
+            bootstrap.Modal.getInstance(document.getElementById('modalCliente')).hide();
+
+            // recargar tabla
+            await cargarClientes();
+        });
+
+        async function eliminar(id) {
+            if (!confirm("¿Seguro que desea eliminar este cliente?")) {
+                return;
+            }
+
+            const resp = await fetch('@Url.Action("EliminarCliente", "Clientes")' + '?id=' + id, {
+                method: "POST"
+            });
+            const data = await resp.json();
+
+            if (data.esError) {
+                alert(data.mensaje);
+                return;
+            }
+
+            await cargarClientes();
+        }
+
+        function limpiarFormulario() {
+            document.getElementById("Id").value = "";
+            document.getElementById("Identificacion").value = "";
+            document.getElementById("Nombre").value = "";
+            document.getElementById("Apellido").value = "";
+            document.getElementById("FechaNacimiento").value = "";
+            document.getElementById("Telefono").value = "";
+            document.getElementById("Correo").value = "";
+            document.getElementById("Direccion").value = "";
+        }
+    </script>
+}

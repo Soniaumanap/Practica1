@@ -1,0 +1,224 @@
+﻿@using BusinessLogicLayer.Dtos
+@{
+    ViewData["Title"] = "Listado de Vehículos";
+}
+
+<h1 class="mb-3">@ViewData["Title"]</h1>
+
+<button id="btnNuevoVehiculo" class="btn btn-primary mb-3">Nuevo Vehículo</button>
+
+<table id="tablaVehiculos" class="table table-striped">
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>Placa</th>
+            <th>Marca</th>
+            <th>Modelo</th>
+            <th>Año</th>
+            <th>ClienteId</th>
+            <th>Acciones</th>
+        </tr>
+    </thead>
+    <tbody>
+        <!-- filas generadas dinámicamente -->
+    </tbody>
+</table>
+
+<!-- Modal Crear / Editar Vehículo -->
+<div class="modal fade" id="modalVehiculo" tabindex="-1" aria-labelledby="modalVehiculoLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <form id="formVehiculo">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="modalVehiculoLabel">Vehículo</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+
+                <div class="modal-body">
+
+                    <input type="hidden" id="Id" name="Id" />
+
+                    <div class="mb-3">
+                        <label class="form-label">Placa</label>
+                        <input class="form-control" id="Placa" name="Placa" />
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Marca</label>
+                        <input class="form-control" id="Marca" name="Marca" />
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Modelo</label>
+                        <input class="form-control" id="Modelo" name="Modelo" />
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Año</label>
+                        <input type="number" min="1900" max="2100" class="form-control" id="Anio" name="Anio" />
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">ClienteId</label>
+                        <input type="number" class="form-control" id="ClienteId" name="ClienteId" />
+                    </div>
+                    <!-- Más adelante ClienteId podría ser un dropdown con los clientes activos -->
+                </div>
+
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+                    <button type="submit" class="btn btn-primary" id="btnGuardarVehiculo">Guardar</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        // Estado global para saber si estamos creando o editando
+        let modoEdicionVehiculo = false;
+
+        document.addEventListener("DOMContentLoaded", function () {
+            cargarVehiculos();
+        });
+
+        // Cargar la tabla de vehículos desde el controlador
+        async function cargarVehiculos() {
+            const resp = await fetch('@Url.Action("ObtenerVehiculos", "Vehiculos")');
+            const data = await resp.json();
+
+            const tbody = document.querySelector("#tablaVehiculos tbody");
+            tbody.innerHTML = "";
+
+            if (data && data.data) {
+                data.data.forEach(v => {
+                    const tr = document.createElement("tr");
+
+                    tr.innerHTML = `
+                        <td>${v.id}</td>
+                        <td>${v.placa}</td>
+                        <td>${v.marca}</td>
+                        <td>${v.modelo}</td>
+                        <td>${v.anio}</td>
+                        <td>${v.clienteId}</td>
+                        <td>
+                            <button class="btn btn-sm btn-warning me-1" onclick="editarVehiculo(${v.id})">Editar</button>
+                            <button class="btn btn-sm btn-danger" onclick="eliminarVehiculo(${v.id})">Eliminar</button>
+                        </td>
+                    `;
+
+                    tbody.appendChild(tr);
+                });
+            } else {
+                const tr = document.createElement("tr");
+                tr.innerHTML = `<td colspan="7" class="text-center text-danger">${data?.mensaje ?? "Error cargando vehículos"}</td>`;
+                tbody.appendChild(tr);
+            }
+        }
+
+        // Botón "Nuevo Vehículo"
+        document.getElementById("btnNuevoVehiculo").addEventListener("click", function () {
+            limpiarFormularioVehiculo();
+            document.getElementById("modalVehiculoLabel").textContent = "Nuevo Vehículo";
+            modoEdicionVehiculo = false;
+
+            const modal = new bootstrap.Modal(document.getElementById('modalVehiculo'));
+            modal.show();
+        });
+
+        // Llenar modal en modo edición
+        async function editarVehiculo(id) {
+            const resp = await fetch('@Url.Action("ObtenerVehiculoPorId", "Vehiculos")' + '?id=' + id);
+            const data = await resp.json();
+
+            if (data.esError) {
+                alert(data.mensaje);
+                return;
+            }
+
+            const v = data.data;
+
+            document.getElementById("Id").value = v.id;
+            document.getElementById("Placa").value = v.placa;
+            document.getElementById("Marca").value = v.marca;
+            document.getElementById("Modelo").value = v.modelo;
+            document.getElementById("Anio").value = v.anio;
+            document.getElementById("ClienteId").value = v.clienteId;
+
+            document.getElementById("modalVehiculoLabel").textContent = "Editar Vehículo";
+            modoEdicionVehiculo = true;
+
+            const modal = new bootstrap.Modal(document.getElementById('modalVehiculo'));
+            modal.show();
+        }
+
+        // Guardar (crear o editar)
+        document.getElementById("formVehiculo").addEventListener("submit", async function (e) {
+            e.preventDefault();
+
+            const vehiculoDto = {
+                id: parseInt(document.getElementById("Id").value || "0"),
+                placa: document.getElementById("Placa").value,
+                marca: document.getElementById("Marca").value,
+                modelo: document.getElementById("Modelo").value,
+                anio: parseInt(document.getElementById("Anio").value || "0"),
+                clienteId: parseInt(document.getElementById("ClienteId").value || "0")
+            };
+
+            const url = modoEdicionVehiculo
+                ? '@Url.Action("EditarVehiculo", "Vehiculos")'
+                : '@Url.Action("CrearVehiculo", "Vehiculos")';
+
+            const resp = await fetch(url, {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/json"
+                },
+                body: JSON.stringify(vehiculoDto)
+            });
+
+            const data = await resp.json();
+
+            if (data.esError) {
+                alert(data.mensaje);
+                return;
+            }
+
+            // Cerrar modal
+            bootstrap.Modal.getInstance(document.getElementById('modalVehiculo')).hide();
+
+            // Recargar
+            await cargarVehiculos();
+        });
+
+        // Eliminar
+        async function eliminarVehiculo(id) {
+            if (!confirm("¿Seguro que desea eliminar este vehículo?")) {
+                return;
+            }
+
+            const resp = await fetch('@Url.Action("EliminarVehiculo", "Vehiculos")' + '?id=' + id, {
+                method: "POST"
+            });
+            const data = await resp.json();
+
+            if (data.esError) {
+                alert(data.mensaje);
+                return;
+            }
+
+            await cargarVehiculos();
+        }
+
+        // Utilidad: limpiar modal
+        function limpiarFormularioVehiculo() {
+            document.getElementById("Id").value = "";
+            document.getElementById("Placa").value = "";
+            document.getElementById("Marca").value = "";
+            document.getElementById("Modelo").value = "";
+            document.getElementById("Anio").value = "";
+            document.getElementById("ClienteId").value = "";
+        }
+    </script>
+}

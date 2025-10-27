@@ -1,0 +1,234 @@
+﻿@using BusinessLogicLayer.Dtos
+@{
+    ViewData["Title"] = "Listado de Citas";
+}
+
+<h1 class="mb-3">@ViewData["Title"]</h1>
+
+<button id="btnNuevaCita" class="btn btn-primary mb-3">Nueva Cita</button>
+
+<table id="tablaCitas" class="table table-striped">
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>ClienteId</th>
+            <th>VehiculoId</th>
+            <th>Fecha Cita</th>
+            <th>Estado</th>
+            <th>Acciones</th>
+        </tr>
+    </thead>
+    <tbody>
+        <!-- Filas generadas dinámicamente -->
+    </tbody>
+</table>
+
+<!-- Modal Crear / Editar Cita -->
+<div class="modal fade" id="modalCita" tabindex="-1" aria-labelledby="modalCitaLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <form id="formCita">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="modalCitaLabel">Cita</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+
+                <div class="modal-body">
+
+                    <input type="hidden" id="Id" name="Id" />
+
+                    <div class="mb-3">
+                        <label class="form-label">ClienteId</label>
+                        <input type="number" class="form-control" id="ClienteId" name="ClienteId" />
+                        <!-- En versión mejorada esto sería un <select> poblado con clientes -->
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">VehiculoId</label>
+                        <input type="number" class="form-control" id="VehiculoId" name="VehiculoId" />
+                        <!-- En versión mejorada esto sería un <select> de vehículos del cliente -->
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Fecha de la Cita</label>
+                        <input type="datetime-local" class="form-control" id="FechaCita" name="FechaCita" />
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Estado</label>
+                        <select class="form-control" id="Estado" name="Estado">
+                            <option value="Ingresada">Ingresada</option>
+                            <option value="Cancelada">Cancelada</option>
+                            <option value="Concluida">Concluida</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+                    <button type="submit" class="btn btn-primary" id="btnGuardarCita">Guardar</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        // Estado para saber si estamos creando o editando
+        let modoEdicionCita = false;
+
+        document.addEventListener("DOMContentLoaded", function () {
+            cargarCitas();
+        });
+
+        // Cargar todas las citas en la tabla
+        async function cargarCitas() {
+            const resp = await fetch('@Url.Action("ObtenerCitas", "Citas")');
+            const data = await resp.json();
+
+            const tbody = document.querySelector("#tablaCitas tbody");
+            tbody.innerHTML = "";
+
+            if (data && data.data) {
+                data.data.forEach(c => {
+                    const fecha = c.fechaCita
+                        ? new Date(c.fechaCita).toLocaleString()
+                        : "";
+
+                    const tr = document.createElement("tr");
+
+                    tr.innerHTML = `
+                        <td>${c.id}</td>
+                        <td>${c.clienteId}</td>
+                        <td>${c.vehiculoId}</td>
+                        <td>${fecha}</td>
+                        <td>${c.estado}</td>
+                        <td>
+                            <button class="btn btn-sm btn-warning me-1" onclick="editarCita(${c.id})">Editar</button>
+                            <button class="btn btn-sm btn-danger" onclick="eliminarCita(${c.id})">Eliminar</button>
+                        </td>
+                    `;
+
+                    tbody.appendChild(tr);
+                });
+            } else {
+                const tr = document.createElement("tr");
+                tr.innerHTML = `<td colspan="6" class="text-center text-danger">${data?.mensaje ?? "Error cargando citas"}</td>`;
+                tbody.appendChild(tr);
+            }
+        }
+
+        // Botón "Nueva Cita"
+        document.getElementById("btnNuevaCita").addEventListener("click", function () {
+            limpiarFormularioCita();
+            document.getElementById("modalCitaLabel").textContent = "Nueva Cita";
+            modoEdicionCita = false;
+
+            const modal = new bootstrap.Modal(document.getElementById('modalCita'));
+            modal.show();
+        });
+
+        // Editar cita (cargar datos al modal)
+        async function editarCita(id) {
+            const resp = await fetch('@Url.Action("ObtenerCitaPorId", "Citas")' + '?id=' + id);
+            const data = await resp.json();
+
+            if (data.esError) {
+                alert(data.mensaje);
+                return;
+            }
+
+            const c = data.data;
+
+            document.getElementById("Id").value = c.id;
+            document.getElementById("ClienteId").value = c.clienteId;
+            document.getElementById("VehiculoId").value = c.vehiculoId;
+
+            // Cargar fecha en formato input datetime-local (YYYY-MM-DDTHH:mm)
+            if (c.fechaCita) {
+                const d = new Date(c.fechaCita);
+                const localIso = d.toISOString().slice(0,16); // "2025-10-30T09:00"
+                document.getElementById("FechaCita").value = localIso;
+            } else {
+                document.getElementById("FechaCita").value = "";
+            }
+
+            document.getElementById("Estado").value = c.estado;
+
+            document.getElementById("modalCitaLabel").textContent = "Editar Cita";
+            modoEdicionCita = true;
+
+            const modal = new bootstrap.Modal(document.getElementById('modalCita'));
+            modal.show();
+        }
+
+        // Guardar cita (crear o editar)
+        document.getElementById("formCita").addEventListener("submit", async function (e) {
+            e.preventDefault();
+
+            const citaDto = {
+                id: parseInt(document.getElementById("Id").value || "0"),
+                clienteId: parseInt(document.getElementById("ClienteId").value || "0"),
+                vehiculoId: parseInt(document.getElementById("VehiculoId").value || "0"),
+                fechaCita: document.getElementById("FechaCita").value, // string ISO-like
+                estado: document.getElementById("Estado").value
+            };
+
+            const url = modoEdicionCita
+                ? '@Url.Action("EditarCita", "Citas")'
+                : '@Url.Action("CrearCita", "Citas")';
+
+            const resp = await fetch(url, {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/json"
+                },
+                body: JSON.stringify(citaDto)
+            });
+
+            const data = await resp.json();
+
+            if (data.esError) {
+                alert(data.mensaje);
+                return;
+            }
+
+            // Cerrar el modal
+            bootstrap.Modal.getInstance(document.getElementById('modalCita')).hide();
+
+            // Recargar la tabla
+            await cargarCitas();
+        });
+
+        // Eliminar cita
+        async function eliminarCita(id) {
+            if (!confirm("¿Seguro que desea eliminar esta cita?")) {
+                return;
+            }
+
+            const resp = await fetch('@Url.Action("EliminarCita", "Citas")' + '?id=' + id, {
+                method: "POST"
+            });
+
+            const data = await resp.json();
+
+            if (data.esError) {
+                alert(data.mensaje);
+                return;
+            }
+
+            await cargarCitas();
+        }
+
+        // Limpia los campos del formulario/ modal
+        function limpiarFormularioCita() {
+            document.getElementById("Id").value = "";
+            document.getElementById("ClienteId").value = "";
+            document.getElementById("VehiculoId").value = "";
+            document.getElementById("FechaCita").value = "";
+            document.getElementById("Estado").value = "Ingresada";
+        }
+    </script>
+}
