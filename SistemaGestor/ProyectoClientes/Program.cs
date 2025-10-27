@@ -1,3 +1,4 @@
+using BusinessLogicLayer.Mapeos;
 using BusinessLogicLayer.Servicios;
 using DataAccessLayer.Repositorio;
 
@@ -5,14 +6,17 @@ var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
 builder.Services.AddControllersWithViews();
+
 builder.Services.AddScoped<IClientesServicio, ClientesServicio>();
 builder.Services.AddScoped<IClientesRepositorio, ClientesRepositorio>();
+
 builder.Services.AddScoped<IVehiculosServicio, VehiculosServicio>();
 builder.Services.AddScoped<IVehiculosRepositorio, VehiculosRepositorio>();
+
 builder.Services.AddScoped<ICitasServicio, CitasServicio>();
 builder.Services.AddScoped<ICitasRepositorio, CitasRepositorio>();
 
-
+builder.Services.AddAutoMapper(cfg => { }, typeof(MapeoClases));
 
 var app = builder.Build();
 

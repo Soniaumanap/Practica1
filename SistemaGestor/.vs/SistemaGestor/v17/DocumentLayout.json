@@ -7,6 +7,10 @@
       "RelativeMoniker": "D:0:0:{62BC61C8-1B48-4CDC-BEC1-27ED42643374}|ProyectoClientes\\ProyectoClientes.csproj|solutionrelative:proyectoclientes\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{62BC61C8-1B48-4CDC-BEC1-27ED42643374}|ProyectoClientes\\ProyectoClientes.csproj|c:\\users\\rangulo\\documents\\pp1\\practica1\\sistemagestor\\proyectoclientes\\controllers\\clientescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62BC61C8-1B48-4CDC-BEC1-27ED42643374}|ProyectoClientes\\ProyectoClientes.csproj|solutionrelative:proyectoclientes\\controllers\\clientescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{7A080CDC-D2A0-4B12-AD76-23E2A7BC1C2A}|DataAccessLayer\\DataAccessLayer.csproj|c:\\users\\rangulo\\documents\\pp1\\practica1\\sistemagestor\\dataaccesslayer\\repositorio\\clientesrepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7A080CDC-D2A0-4B12-AD76-23E2A7BC1C2A}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\repositorio\\clientesrepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -41,10 +45,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{62BC61C8-1B48-4CDC-BEC1-27ED42643374}|ProyectoClientes\\ProyectoClientes.csproj|c:\\users\\rangulo\\documents\\pp1\\practica1\\sistemagestor\\proyectoclientes\\controllers\\vehiculoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{62BC61C8-1B48-4CDC-BEC1-27ED42643374}|ProyectoClientes\\ProyectoClientes.csproj|solutionrelative:proyectoclientes\\controllers\\vehiculoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{62BC61C8-1B48-4CDC-BEC1-27ED42643374}|ProyectoClientes\\ProyectoClientes.csproj|c:\\users\\rangulo\\documents\\pp1\\practica1\\sistemagestor\\proyectoclientes\\controllers\\clientescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{62BC61C8-1B48-4CDC-BEC1-27ED42643374}|ProyectoClientes\\ProyectoClientes.csproj|solutionrelative:proyectoclientes\\controllers\\clientescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{8ED2635C-DCBA-4971-B151-B3B7EB1D5C69}|BusinessLogicLayer\\BusinessLogicLayer.csproj|c:\\users\\rangulo\\documents\\pp1\\practica1\\sistemagestor\\businesslogiclayer\\servicios\\citasservicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -148,14 +148,14 @@
               "RelativeDocumentMoniker": "ProyectoClientes\\Program.cs",
               "ToolTip": "C:\\Users\\rangulo\\Documents\\PP1\\Practica1\\SistemaGestor\\ProyectoClientes\\Program.cs",
               "RelativeToolTip": "ProyectoClientes\\Program.cs",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAYwCoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-27T02:44:38.825Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 9,
               "Title": "CitasController.cs",
               "DocumentMoniker": "C:\\Users\\rangulo\\Documents\\PP1\\Practica1\\SistemaGestor\\ProyectoClientes\\Controllers\\CitasController.cs",
               "RelativeDocumentMoniker": "ProyectoClientes\\Controllers\\CitasController.cs",
@@ -163,12 +163,11 @@
               "RelativeToolTip": "ProyectoClientes\\Controllers\\CitasController.cs",
               "ViewState": "AgIAADYAAAAAAAAAAAA4wEwAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-27T01:44:35.532Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-27T01:44:35.532Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 10,
               "Title": "VehiculosController.cs",
               "DocumentMoniker": "C:\\Users\\rangulo\\Documents\\PP1\\Practica1\\SistemaGestor\\ProyectoClientes\\Controllers\\VehiculosController.cs",
               "RelativeDocumentMoniker": "ProyectoClientes\\Controllers\\VehiculosController.cs",
@@ -176,18 +175,17 @@
               "RelativeToolTip": "ProyectoClientes\\Controllers\\VehiculosController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAEsAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-27T01:44:02.292Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-27T01:44:02.292Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 1,
               "Title": "ClientesController.cs",
               "DocumentMoniker": "C:\\Users\\rangulo\\Documents\\PP1\\Practica1\\SistemaGestor\\ProyectoClientes\\Controllers\\ClientesController.cs",
               "RelativeDocumentMoniker": "ProyectoClientes\\Controllers\\ClientesController.cs",
               "ToolTip": "C:\\Users\\rangulo\\Documents\\PP1\\Practica1\\SistemaGestor\\ProyectoClientes\\Controllers\\ClientesController.cs",
               "RelativeToolTip": "ProyectoClientes\\Controllers\\ClientesController.cs",
-              "ViewState": "AgIAAB0AAAAAAAAAAAAwwAkAAAA9AAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-27T01:40:38.939Z",
               "EditorCaption": ""
@@ -202,8 +200,7 @@
               "RelativeToolTip": "BusinessLogicLayer\\Servicios\\CitasServicio.cs",
               "ViewState": "AgIAAA0AAAAAAAAAAADwv1wAAAA6AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-27T00:19:32.099Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-27T00:19:32.099Z"
             },
             {
               "$type": "Document",
@@ -215,12 +212,11 @@
               "RelativeToolTip": "BusinessLogicLayer\\Servicios\\ICitasServicio.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-27T00:19:05.759Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-27T00:19:05.759Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "ClientesServicio.cs",
               "DocumentMoniker": "C:\\Users\\rangulo\\Documents\\PP1\\Practica1\\SistemaGestor\\BusinessLogicLayer\\Servicios\\ClientesServicio.cs",
               "RelativeDocumentMoniker": "BusinessLogicLayer\\Servicios\\ClientesServicio.cs",
@@ -228,12 +224,11 @@
               "RelativeToolTip": "BusinessLogicLayer\\Servicios\\ClientesServicio.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAiAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-25T23:52:10.151Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-25T23:52:10.151Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "IClientesRepositorio.cs",
               "DocumentMoniker": "C:\\Users\\rangulo\\Documents\\PP1\\Practica1\\SistemaGestor\\DataAccessLayer\\Repositorio\\IClientesRepositorio.cs",
               "RelativeDocumentMoniker": "DataAccessLayer\\Repositorio\\IClientesRepositorio.cs",
@@ -241,12 +236,11 @@
               "RelativeToolTip": "DataAccessLayer\\Repositorio\\IClientesRepositorio.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-12T03:46:51.197Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-12T03:46:51.197Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "ClientesRepositorio.cs",
               "DocumentMoniker": "C:\\Users\\rangulo\\Documents\\PP1\\Practica1\\SistemaGestor\\DataAccessLayer\\Repositorio\\ClientesRepositorio.cs",
               "RelativeDocumentMoniker": "DataAccessLayer\\Repositorio\\ClientesRepositorio.cs",
@@ -254,12 +248,11 @@
               "RelativeToolTip": "DataAccessLayer\\Repositorio\\ClientesRepositorio.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAFUAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-12T03:54:14.887Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-12T03:54:14.887Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 8,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\rangulo\\Documents\\PP1\\Practica1\\SistemaGestor\\ProyectoClientes\\Views\\Clientes\\Index.cshtml",
               "RelativeDocumentMoniker": "ProyectoClientes\\Views\\Clientes\\Index.cshtml",
@@ -267,12 +260,11 @@
               "RelativeToolTip": "ProyectoClientes\\Views\\Clientes\\Index.cshtml",
               "ViewState": "AgIAABcAAAAAAAAAAAAmwPIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-27T01:55:36.242Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-27T01:55:36.242Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 7,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\rangulo\\Documents\\PP1\\Practica1\\SistemaGestor\\ProyectoClientes\\Views\\Vehiculos\\Index.cshtml",
               "RelativeDocumentMoniker": "ProyectoClientes\\Views\\Vehiculos\\Index.cshtml",
@@ -280,12 +272,11 @@
               "RelativeToolTip": "ProyectoClientes\\Views\\Vehiculos\\Index.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAOAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-27T02:26:07.909Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-27T02:26:07.909Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\rangulo\\Documents\\PP1\\Practica1\\SistemaGestor\\ProyectoClientes\\Views\\Citas\\Index.cshtml",
               "RelativeDocumentMoniker": "ProyectoClientes\\Views\\Citas\\Index.cshtml",
@@ -293,12 +284,11 @@
               "RelativeToolTip": "ProyectoClientes\\Views\\Citas\\Index.cshtml",
               "ViewState": "AgIAAHgAAAAAAAAAAAAmwOoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-27T02:35:20.121Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-27T02:35:20.121Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "_Layout.cshtml",
               "DocumentMoniker": "C:\\Users\\rangulo\\Documents\\PP1\\Practica1\\SistemaGestor\\ProyectoClientes\\Views\\Shared\\_Layout.cshtml",
               "RelativeDocumentMoniker": "ProyectoClientes\\Views\\Shared\\_Layout.cshtml",
@@ -306,8 +296,7 @@
               "RelativeToolTip": "ProyectoClientes\\Views\\Shared\\_Layout.cshtml",
               "ViewState": "AgIAAEAAAAAAAAAAAAAIwF8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-27T02:35:41.011Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-27T02:35:41.011Z"
             },
             {
               "$type": "Document",
@@ -319,8 +308,7 @@
               "RelativeToolTip": "BusinessLogicLayer\\Servicios\\VehiculosServicio.cs",
               "ViewState": "AgIAABUAAAAAAAAAAADwv2gAAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-26T23:35:39.732Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-26T23:35:39.732Z"
             },
             {
               "$type": "Document",
@@ -332,8 +320,7 @@
               "RelativeToolTip": "DataAccessLayer\\Repositorio\\CitasRepositorio.cs",
               "ViewState": "AgIAAAYAAAAAAAAAAAAAAB4AAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-26T20:38:34.698Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-26T20:38:34.698Z"
             },
             {
               "$type": "Document",
@@ -345,8 +332,7 @@
               "RelativeToolTip": "BusinessLogicLayer\\Servicios\\IVehiculosServicio.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAUAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-26T23:33:48.65Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-26T23:33:48.65Z"
             },
             {
               "$type": "Document",
@@ -358,8 +344,7 @@
               "RelativeToolTip": "BusinessLogicLayer\\Servicios\\IClientesServicio.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-25T23:01:30.528Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-25T23:01:30.528Z"
             },
             {
               "$type": "Document",
@@ -371,8 +356,7 @@
               "RelativeToolTip": "BusinessLogicLayer\\Mapeos\\MapeoClases.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-12T04:26:03.212Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-12T04:26:03.212Z"
             },
             {
               "$type": "Document",
@@ -384,8 +368,7 @@
               "RelativeToolTip": "DataAccessLayer\\Repositorio\\VehiculosRepositorio.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAGsAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-26T19:57:27.664Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-26T19:57:27.664Z"
             },
             {
               "$type": "Document",
@@ -397,8 +380,7 @@
               "RelativeToolTip": "DataAccessLayer\\Repositorio\\ICitasRepositorio.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-26T20:36:23.384Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-26T20:36:23.384Z"
             },
             {
               "$type": "Document",
@@ -410,8 +392,7 @@
               "RelativeToolTip": "BusinessLogicLayer\\Dtos\\VehiculosDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-26T20:39:33.771Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-26T20:39:33.771Z"
             },
             {
               "$type": "Document",
@@ -423,8 +404,7 @@
               "RelativeToolTip": "DataAccessLayer\\Repositorio\\IVehiculosRepositorio.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-26T19:54:42.958Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-26T19:54:42.958Z"
             },
             {
               "$type": "Document",
@@ -436,8 +416,7 @@
               "RelativeToolTip": "BusinessLogicLayer\\Dtos\\ClientesDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-25T22:49:13.258Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-25T22:49:13.258Z"
             },
             {
               "$type": "Document",
@@ -449,8 +428,7 @@
               "RelativeToolTip": "BusinessLogicLayer\\Dtos\\CustomResponse.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-25T23:03:28.301Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-25T23:03:28.301Z"
             },
             {
               "$type": "Document",
@@ -462,8 +440,7 @@
               "RelativeToolTip": "BusinessLogicLayer\\Dtos\\CitasDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-26T20:40:17.038Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-26T20:40:17.038Z"
             },
             {
               "$type": "Document",
@@ -475,8 +452,7 @@
               "RelativeToolTip": "DataAccessLayer\\Entidades\\Citas.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-26T20:32:56.969Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-26T20:32:56.969Z"
             },
             {
               "$type": "Document",
@@ -488,8 +464,7 @@
               "RelativeToolTip": "DataAccessLayer\\Entidades\\Vehiculos.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-26T19:52:37.384Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-26T19:52:37.384Z"
             },
             {
               "$type": "Document",
@@ -501,8 +476,7 @@
               "RelativeToolTip": "DataAccessLayer\\Entidades\\Clientes.cs",
               "ViewState": "AgIAAAUAAAAAAAAAAAAIwBgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-12T03:45:04.085Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-12T03:45:04.085Z"
             },
             {
               "$type": "Document",
